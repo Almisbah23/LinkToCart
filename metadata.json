@@ -1,0 +1,8 @@
+{
+  "name": "Ideate: The AI Creative Studio",
+  "description": "A powerful multi-modal brainstorming suite to help you refine, visualize, architect, and research your next big idea using Gemini 3 and 2.5 series models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
